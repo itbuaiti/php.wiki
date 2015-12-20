@@ -1,0 +1,3 @@
+<?php
+echo 'Hello World!'; //打印你好世界
+?>
